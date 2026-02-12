@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <h3>Login Berhasil 🎉</h3>
+    <p>Mengalihkan ke biodata...</p>
+  </div>
+</div>
+
+<div class="card">
+
+  <div class="left">
+    <img src="illustrasi.png" alt="Login">
+  </div>
+
+  <div class="right">
+    <h2>Welcome</h2>
+
+    <form onsubmit="showPopup(event)">
+      <div class="input-box">
+        <input type="text" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-box">
+        <input type="password" required>
+        <label>Password</label>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+</div>
+
+<script>
+function showPopup(e){
+  e.preventDefault();
+  document.getElementById("popup").classList.add("active");
+
+  setTimeout(()=>{
+    window.location.href="biodata.html";
+  },2000);
+}
+</script>
+
+</body>
+</html>
